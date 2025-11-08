@@ -1,0 +1,215 @@
+
+header {
+    background: transparent; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 50px; 
+    margin: 0;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+.about-background {
+    background: url("../images/background-contacts.png") no-repeat center center fixed;
+    background-size: cover;
+    color: #343232; 
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+    overflow-y: hidden; 
+}
+
+.about-background header .logo,
+.about-background header nav a {
+    color: #156669;
+}
+.about-background header nav a:hover,
+.about-background header nav a.active {
+    color: #ffffff;
+}
+
+.contact-main {
+    max-width: 1200px;
+    margin: 5px auto 0; 
+    padding: 10px 100px; 
+    
+    flex-grow: 1; 
+    min-height: 0; 
+    overflow-y: auto; 
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-title {
+    font-size: 3em;
+    color: #156669; 
+    font-family: 'Gambetta'; 
+    flex-shrink: 0; 
+    margin-bottom: 20px; 
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-grow: 1;
+    min-height: 0;
+}
+
+.glass-box {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); 
+    border: 1px solid rgba(255, 255, 255, 0.2); 
+    padding: 25px; 
+    overflow-y: auto; 
+    min-height: 0;
+}
+.glass-box:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 40px rgba(21, 102, 105, 0.25);
+  border-color: rgba(239, 239, 239, 0.4);
+    transition: all 0.3s ease;
+}
+
+
+.contact-form-box {
+    flex: 2; 
+    min-width: 450px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.132);
+    border-radius: 8px;
+    background-color: rgba(48, 46, 46, 0.2); 
+    color: #156669;
+    font-family: 'ClashGrotesk';
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #156669;
+}
+
+.message-status {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.contact-info-box {
+    flex: 1;
+    min-width: 300px;
+    display: flex; 
+    flex-direction: column;
+}
+
+.contact-info-box h2 {
+    font-family: 'Gambetta';
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #151514;
+}
+.contact-info-box p {
+    margin-bottom: 15px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #156669;
+    width: 100%; 
+}
+
+.info-item i {
+    font-size: 1.2rem;
+    color: #156669;
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+.info-item a {
+    color: #156669; 
+    text-decoration: none;
+    transition: color 0.3s;
+    font-weight: bold; 
+}
+
+.info-item a:hover {
+    color: #fff;
+}
+
+.download-btn {
+    margin-top: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px; 
+        flex-direction: column; 
+        gap: 10px;
+    }
+    nav ul {
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .contact-main {
+        padding: 20px;
+        margin-top: 5px; 
+        margin-bottom: 0; 
+    }
+    
+    .contact-container {
+        flex-direction: column; 
+        gap: 20px;
+    }
+    .contact-form-box,
+    .contact-info-box {
+        flex: auto;
+        min-width: 100%;
+    }
+}
+

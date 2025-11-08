@@ -1,0 +1,74 @@
+@font-face {
+    font-family: 'Roca One';
+    src: url('../fonts/Roca-Regular.ttf') format('truetype'); 
+    font-weight: normal;
+    font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Gambetta', 'ClashGrotesk'; 
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px 50px; 
+    font-size: larger;
+}
+
+.logo {
+    font-family: 'Gambetta';
+    font-size: 1.8rem;
+    color: #156669;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #156669;
+    font-weight: 500;
+    transition: color 0.3s;
+    font-family: 'Gambetta';
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    background: #eeecde;
+    color: #156669;
+    padding: 9px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    font-family: 'ClashGrotesk'; 
+    transition: background 0.3s, transform 0.2s;
+    border: 1.5px solid #156669; 
+}
+
+.btn:hover {
+    background: #156669;
+    transform: scale(1.05);
+    color: white; 
+}

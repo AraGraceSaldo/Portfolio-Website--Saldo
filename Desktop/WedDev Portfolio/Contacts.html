@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    
+    <link rel="stylesheet" href="css/global.css"> 
+    <link rel="stylesheet" href="css/Contacts.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="about-background"> 
+    <header>
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li> 
+                <li><a href="About.html">About Me</a></li>
+                <li><a href="Projects.html">Projects</a></li>
+                <li><a href="Contacts.html" class="active">Contacts</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <h1 class="contact-title">Get In Touch</h1>
+
+        <section class="contact-container">
+            
+            <div class="glass-box contact-form-box">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required placeholder="example@domain.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Hiring opportunity or collaboration">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project or inquiry..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                    <div id="form-message" class="message-status"></div>
+                </form>
+            </div>
+            
+            <div class="glass-box contact-info-box">
+                <h2>Alternative Contact</h2>
+                <p>Feel free to connect through these channels.</p>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:arasaldo15@gmail.com">arasaldo15@gmail.com</a> 
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+639952070719">0995 207 0719</a>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Quezon City, Philippines</span>
+                </div>
+
+                <h2>Professional Links</h2>
+
+                <div class="info-item">
+                    <i class="fab fa-github"></i>
+                    <a href="https://github.com/AraGraceSaldo" target="_blank">GitHub - Ara Grace Saldo</a>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/ara-grace-saldo-557a67395" target="_blank">LinkedIn/ AraGraceSaldo</a>
+                </div>
+                
+                <a href="images/Saldo_Resume.pdf.png" target="_blank" download class="btn download-btn">Download Resume</a>
+            </div>
+            
+        </section>
+    </main>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const messageStatus = document.getElementById('form-message');
+            messageStatus.textContent = 'Thank you! Your message would be sent.';
+            messageStatus.style.color = '#156669';
+            setTimeout(() => {
+                messageStatus.textContent = '';
+                event.target.reset();
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
+```eof
+
