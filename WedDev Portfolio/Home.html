@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ara Grace Saldo | Portfolio</title>
+
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="Home.html" class="active">Home</a></li>
+        <li><a href="About.html">About Me</a></li>
+        <li><a href="Projects.html">Projects</a></li>
+        <li><a href="Contacts.html">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="photo">
+      <img src="images/myphoto.jpg" alt="Ara Grace Photo">
+    </div>
+
+    <div class="intro">
+      <p id="typewriter"></p>
+      <h1 id="name"></h1>
+      <h2 id="subtitle">Driven to learn, ready to grow.</h2>
+      <a href="About.html" class="btn">View Details</a>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const typewriterElement = document.getElementById("typewriter");
+      const nameElement = document.getElementById("name");
+      const subtitleElement = document.getElementById("subtitle");
+
+      const firstText = "Hi there, I'm ";
+      const secondText = "Ara Grace Saldo";
+      let index1 = 0, index2 = 0;
+
+      function typeFirstText() {
+        if (index1 < firstText.length) {
+          typewriterElement.textContent += firstText.charAt(index1);
+          index1++;
+          setTimeout(typeFirstText, 90);
+        } else {
+          setTimeout(typeSecondText, 400);
+        }
+      }
+
+      function typeSecondText() {
+        if (index2 < secondText.length) {
+          nameElement.textContent += secondText.charAt(index2);
+          index2++;
+          setTimeout(typeSecondText, 110);
+        } else {
+          nameElement.classList.add("blink");
+          setTimeout(() => subtitleElement.classList.add("fade-in"), 500);
+        }
+      }
+
+      typeFirstText();
+    });
+  </script>
+
+</body>
+</html>
